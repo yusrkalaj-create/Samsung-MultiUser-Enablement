@@ -1,0 +1,6 @@
+id=multiuser_enable
+name=Multi-User Enablement
+version=1.0
+versionCode=1
+author=Yusr Kalaji
+description=Enables Android multi-user support on this device
